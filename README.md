@@ -52,3 +52,17 @@ The backgrounds where the documents are kept were varying making the traditional
 poetry add torch torchvision --source pytorch_cuda 
 ```
 
+
+## Bonus
+
+Converted the program to a small FAST API application. Can be run as below:
+
+```bash
+
+cd src\imageforensics
+poetry run uvicorn app:app --reload
+
+ ```
+
+
+
