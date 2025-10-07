@@ -1,4 +1,4 @@
-# Image Deskew using OpenCV, python, Poetry, Segmentation Model and deskew library.
+# Image Deskew using OpenCV, python, Poetry, Segmentation Model, FASTAPI and deskew library.
 
 ### 1. Install Dependencies
 Install required libraries with **Poetry**:
