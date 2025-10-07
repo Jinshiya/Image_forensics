@@ -1,4 +1,4 @@
-# How to run the code?
+# Image Deskew using OpenCV, python, Poetry, Segmentation Model and deskew library.
 
 ### 1. Install Dependencies
 Install required libraries with **Poetry**:
